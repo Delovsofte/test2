@@ -1,0 +1,27 @@
+<?
+$MESS ['SCODER_BUYMORE_PAGE_TITLE'] = "Profiles";
+$MESS ['ACCESS_DENIED'] = "Access is denied";
+$MESS ['SCODER_BUYMORE_NAV'] = "Profiles";
+$MESS ['SCODER_BUYMORE_FIND'] = "Find";
+
+$MESS ['SCODER_BUYMORE_ACTIVE'] = "Activity";
+$MESS ['SCODER_BUYMORE_ACTIVE_TEXT_Y'] = "yes";
+$MESS ['SCODER_BUYMORE_ACTIVE_TEXT_N'] = "not";
+$MESS ['SCODER_BUYMORE_F_ALL'] = "all";
+$MESS ['SCODER_BUYMORE_SORT'] = "Sorting";
+$MESS ['SCODER_BUYMORE_NAME'] = "Name";
+
+$MESS["SCODER_BUYMORE_ADD"] = "Add";
+$MESS["SCODER_BUYMORE_ADD_TITLE"] = "Add profile";
+$MESS["SCODER_BUYMORE_CONTEXT_EDIT"] = "Edit";
+$MESS["SCODER_BUYMORE_CONTEXT_DELETE"] = "Delete";
+$MESS["SCODER_BUYMORE_DELETE_CONFIRM"] = "Are you sure you want to delete this profile?";
+$MESS["SCODER_NOT_VALUE"] = "not:";
+
+$MESS["SCODER_BUYMORE_SORT_PRICE_ASC"] = "Ascending prices";
+$MESS["SCODER_BUYMORE_SORT_PRICE_DESC"] = "Descending Price";
+$MESS["SCODER_BUYMORE_SORT_MIN"] = "Minimize discounts";
+$MESS["SCODER_BUYMORE_SORT_MAX"] = "Maximize discounts";
+$MESS["SCODER_BUYMORE_SORT_ID_ASC"] = "By age id";
+$MESS["SCODER_BUYMORE_SORT_ID_DESC"] = "Descending ID";
+?>
