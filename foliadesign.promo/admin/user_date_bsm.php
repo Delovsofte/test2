@@ -1,1 +1,0 @@
-<?define("foliadesign_promo_TEMPORARY_CACHE", "dzBRA3oyBlZqASxlVDYKfgYg");?>
