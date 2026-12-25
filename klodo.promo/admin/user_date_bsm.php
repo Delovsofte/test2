@@ -1,1 +1,0 @@
-<?php define("klodo_promo_TEMPORARY_CACHE", "MjA5OS0xMi0zMQ=="); ?>
